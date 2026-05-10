@@ -1,0 +1,34 @@
+This practical is VERY simple.
+
+What You Need
+Install Node.js
+
+Download:
+Node.js
+
+Check installation:
+
+node -v
+npm -v
+Create Project Folder
+13a-node-static
+
+Open folder in VS Code.
+
+Open Terminal
+npm init -y
+
+This creates:
+
+package.json
+Install Express
+npm install express
+Folder Structure
+13a-node-static
+│
+├── server.js
+├── package.json
+│
+└── public
+      ├── index.html
+      └── style.css
